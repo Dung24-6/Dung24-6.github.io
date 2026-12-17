@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -112,4 +112,116 @@
 
     <script src="app.js"></script>
   </body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7eee7">
+<title>Private Date Invitation — Babi Sưn</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Dancing+Script:wght@500;600;700&display=swap');
+:root{--paper:#fffaf5;--ink:#432b29;--wine:#792f35;--rose:#c77c78;--gold:#bd9865;--muted:#92736b;--line:#ead9c9}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 15% 10%,#fffaf3 0,transparent 38%),radial-gradient(ellipse at 85% 85%,#ead7c9 0,transparent 38%),#f3e8df;color:var(--ink);font-family:'DM Sans',sans-serif;display:grid;place-items:center;padding:38px 18px;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:260px;height:260px;border:1px solid #d9c2aa66;border-radius:50%;pointer-events:none}
+body:before{top:-130px;left:-110px}body:after{bottom:-150px;right:-100px}
+.card{width:min(100%,760px);position:relative;background:var(--paper);border:1px solid #c6a477;border-radius:22px;padding:clamp(28px,6vw,58px);box-shadow:0 24px 70px #68483a20,0 3px 12px #68483a12;overflow:hidden}
+.card:before{content:"";position:absolute;inset:9px;border:1px solid #e8d7c5;border-radius:15px;pointer-events:none}
+.corner{position:absolute;color:#c28c78;font-size:24px;opacity:.8}.tl{top:22px;left:24px}.tr{top:22px;right:24px}.bl{bottom:20px;left:24px}.br{bottom:20px;right:24px}
+.header{text-align:center;position:relative;z-index:1}
+.eyebrow{letter-spacing:.25em;text-transform:uppercase;font-size:11px;color:#a47c58;font-weight:700}
+.spark{color:#bd9865;margin:0 7px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(34px,7vw,53px);line-height:1.13;margin:19px 0 5px;color:#5e292d;font-weight:600}
+.nickname{font-family:'Dancing Script',cursive;font-size:clamp(22px,4vw,29px);color:#a96e68}
+.intro{font-size:13px;color:var(--muted);margin:17px 0 0;letter-spacing:.04em}
+.date-pill{display:inline-flex;align-items:center;gap:10px;margin:27px auto 20px;background:linear-gradient(135deg,#7b3037,#64262d);color:#fff9f2;padding:11px 23px;border-radius:99px;font-weight:700;font-size:14px;box-shadow:0 7px 18px #702d3528}
+.date-pill span{color:#e9c9a5}
+.venue{margin:0 auto 25px;text-align:center}
+.venue strong{display:block;font-family:'Playfair Display',serif;font-size:21px;color:#533331;margin-bottom:7px}
+.venue p{margin:3px 0;color:#846b62;font-size:14px;line-height:1.6}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);margin:25px 0 26px}
+.section-label{display:flex;align-items:center;gap:10px;color:#8b5550;font-family:'Playfair Display',serif;font-size:19px;margin:0 0 18px}
+.section-label:after{content:"";height:1px;flex:1;background:var(--line)}
+.timeline{background:linear-gradient(135deg,#fbf2eb,#f7eee8);border:1px solid #efdfd2;border-left:4px solid #c39b6d;border-radius:17px;padding:20px 22px 18px}
+.event{display:grid;grid-template-columns:76px 1fr;gap:12px;align-items:start;padding:9px 0}
+.time{font-weight:700;color:#853d40;font-size:14px;white-space:nowrap}
+.desc{font-size:14px;line-height:1.55;color:#594541}
+.desc b{color:#593033}
+.note{text-align:center;margin:25px 0 0;font-family:'Dancing Script',cursive;font-size:clamp(20px,4vw,25px);color:#99645f;line-height:1.5}
+.note .heart{color:#b64e55;font-family:sans-serif;font-size:18px}
+.footer{text-align:center;margin-top:27px;color:#b08b70;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.countdown{display:flex;justify-content:center;gap:10px;margin-top:24px}
+.unit{min-width:62px;padding:9px 8px;background:#fff5ee;border:1px solid #ecd9ca;border-radius:12px;text-align:center}
+.unit strong{display:block;color:#77353a;font-size:20px;font-family:'Playfair Display',serif}
+.unit small{display:block;color:#a17f70;font-size:9px;letter-spacing:.13em;text-transform:uppercase;margin-top:2px}
+.count-label{text-align:center;color:#a17e6d;font-size:10px;letter-spacing:.17em;text-transform:uppercase;margin-top:23px}
+.flower{position:absolute;opacity:.16;color:#bd8d7b;font-size:74px;pointer-events:none}
+.f1{left:-13px;top:42%}.f2{right:-10px;bottom:18%;font-size:58px}
+.signature{margin-top:17px;font-family:'Dancing Script',cursive;font-size:23px;color:#9a655e;text-align:center}
+@media(max-width:520px){body{padding:15px 10px}.card{padding:34px 22px;border-radius:17px}.event{grid-template-columns:65px 1fr;gap:8px}.timeline{padding:14px 13px}.desc{font-size:13px}.venue p{font-size:13px}.unit{min-width:54px}.countdown{gap:6px}}
+@media(prefers-reduced-motion:no-preference){.card{animation:rise .9s ease both}.date-pill{animation:softPulse 3.8s ease-in-out infinite}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes softPulse{50%{box-shadow:0 9px 24px #702d3540}}}
+</style>
+</head>
+<body>
+<main class="card">
+  <span class="corner tl">✿</span><span class="corner tr">✧</span>
+  <span class="corner bl">♡</span><span class="corner br">✿</span>
+  <span class="flower f1">❀</span><span class="flower f2">✿</span>
+  <header class="header">
+    <div class="eyebrow"><span class="spark">✦</span> Private date invitation <span class="spark">✦</span></div>
+    <h1>Nguyễn Hồng Nhung</h1>
+    <div class="nickname">~ Babi Sưn Dễ Thiu ~</div>
+    <p class="intro">Một lời mời nhỏ dành riêng cho người thương của anh</p>
+    <div class="date-pill">Thứ Bảy <span>•</span> 19 . 12 . 2026</div>
+  </header>
+
+  <section class="venue">
+    <strong>Lumé Restaurant</strong>
+    <p>Tầng B1 – Classyc Hotel</p>
+    <p>59 Hàng Buồm, Hoàn Kiếm, Hà Nội</p>
+  </section>
+
+  <div class="rule"></div>
+
+  <section>
+    <h2 class="section-label">♡ Lịch trình buổi hẹn</h2>
+    <div class="timeline">
+      <div class="event"><div class="time">19:00</div><div class="desc">Có mặt đón người yêu <b>♡</b></div></div>
+      <div class="event"><div class="time">19:30</div><div class="desc">Ăn tối ấm cúng tại <b>Lumé Restaurant</b></div></div>
+      <div class="event"><div class="time">22:00</div><div class="desc">Chụp photobooth, lưu giữ những khoảnh khắc đáng yêu</div></div>
+      <div class="event"><div class="time">Sau đó</div><div class="desc">Dạo phố đêm, ngắm quang cảnh, tâm sự và cùng nhìn lại chặng đường đã qua</div></div>
+      <div class="event"><div class="time">Cuối buổi</div><div class="desc">Đưa công chúa về nhà an toàn <b>♡</b></div></div>
+    </div>
+  </section>
+
+  <div class="count-label">Đếm ngược đến buổi hẹn của chúng mình</div>
+  <div class="countdown" aria-live="polite">
+    <div class="unit"><strong id="days">--</strong><small>Ngày</small></div>
+    <div class="unit"><strong id="hours">--</strong><small>Giờ</small></div>
+    <div class="unit"><strong id="minutes">--</strong><small>Phút</small></div>
+    <div class="unit"><strong id="seconds">--</strong><small>Giây</small></div>
+  </div>
+
+  <p class="note">Chỉ cần em xinh đẹp và mỉm cười,<br>mọi thứ còn lại để anh lo <span class="heart">♥</span></p>
+  <div class="signature">Looking forward to our little date ♡</div>
+  <div class="footer">Made with love · Just for you</div>
+</main>
+<script>
+const target = new Date(2026, 11, 19, 19, 0, 0);
+function updateCountdown(){
+  let diff = target - new Date();
+  if(diff <= 0){ document.querySelector('.count-label').textContent = 'Ngày hẹn của chúng mình đã đến ♡'; diff = 0; }
+  const d=Math.floor(diff/86400000), h=Math.floor(diff%86400000/3600000), m=Math.floor(diff%3600000/60000), s=Math.floor(diff%60000/1000);
+  document.getElementById('days').textContent=d;
+  document.getElementById('hours').textContent=String(h).padStart(2,'0');
+  document.getElementById('minutes').textContent=String(m).padStart(2,'0');
+  document.getElementById('seconds').textContent=String(s).padStart(2,'0');
+}
+updateCountdown(); setInterval(updateCountdown,1000);
+</script>
+</body>
 </html>
